@@ -38,7 +38,7 @@ interface QuoteItem {
   rate: number;
 }
 
-interface QuotationData {
+export interface QuotationData {
   customerName: string;
   customerPhone?: string;
   address?: string;
